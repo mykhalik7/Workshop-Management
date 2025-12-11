@@ -1,0 +1,50 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36804.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Plugins", "Plugins", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EduCo.Contact", "EduCo.Contact\EduCo.Contact.csproj", "{71C4D5F0-2C9B-4E11-BEC1-56429EB816CA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EduCo.Workshop", "EduCo.Workshop\EduCo.Workshop.csproj", "{53810821-B35C-43B4-A6B2-630C68ACD892}"
+EndProject
+Project("{D954291E-2A0B-460D-934E-DC6B0785DB48}") = "EduCo.Shared", "EduCo.Shared\EduCo.Shared.shproj", "{790A23C1-BDF5-4E52-A9FA-6E0C3F348624}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Web resources", "Web resources\Web resources.csproj", "{AEB5FA44-C6C9-41C2-9E39-4A8547682C49}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{71C4D5F0-2C9B-4E11-BEC1-56429EB816CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71C4D5F0-2C9B-4E11-BEC1-56429EB816CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71C4D5F0-2C9B-4E11-BEC1-56429EB816CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71C4D5F0-2C9B-4E11-BEC1-56429EB816CA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{53810821-B35C-43B4-A6B2-630C68ACD892}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53810821-B35C-43B4-A6B2-630C68ACD892}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53810821-B35C-43B4-A6B2-630C68ACD892}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53810821-B35C-43B4-A6B2-630C68ACD892}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AEB5FA44-C6C9-41C2-9E39-4A8547682C49}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AEB5FA44-C6C9-41C2-9E39-4A8547682C49}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AEB5FA44-C6C9-41C2-9E39-4A8547682C49}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AEB5FA44-C6C9-41C2-9E39-4A8547682C49}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{71C4D5F0-2C9B-4E11-BEC1-56429EB816CA} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{53810821-B35C-43B4-A6B2-630C68ACD892} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6383BF31-D4D6-4B14-BB08-53BAC260B9D2}
+	EndGlobalSection
+	GlobalSection(SharedMSBuildProjectFiles) = preSolution
+		EduCo.Shared\EduCo.Shared.projitems*{53810821-b35c-43b4-a6b2-630c68acd892}*SharedItemsImports = 4
+		EduCo.Shared\EduCo.Shared.projitems*{71c4d5f0-2c9b-4e11-bec1-56429eb816ca}*SharedItemsImports = 4
+		EduCo.Shared\EduCo.Shared.projitems*{790a23c1-bdf5-4e52-a9fa-6e0c3f348624}*SharedItemsImports = 13
+	EndGlobalSection
+EndGlobal

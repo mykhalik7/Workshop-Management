@@ -1,0 +1,11 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs
+/EduCo.Workshop/bin/Debug
+/EduCo.Workshop/obj
+/packages
+/Web resources/obj
+/EduCo.Contact/bin/Debug
+/EduCo.Contact/obj
